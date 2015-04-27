@@ -13,7 +13,7 @@ The Pestilence Engine will be designed first and foremost for accessibility of t
 
 ### Focused Tools 
 ## UI Parser
-The UI Parser will be ablet o read in basic CSS and generate UI elements with it. This parser may or may not use the open source Webkit to do this. 
+The UI Parser will be ablet o read in basic CSS and generate UI elements with it. This parser may or may not use the open source Webkit to do this. May also use [Awesomium](http://www.awesomium.com/).
 
 ### Font Rendering
 We may use [OGLFT](http://oglft.sourceforge.net/) to render true-type text.
